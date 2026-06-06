@@ -1,0 +1,4 @@
+send_brandkit.py
+verify.png
+*.dpapi
+.secrets/

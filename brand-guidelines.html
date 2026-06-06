@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entyti India — Brand Guidelines</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=Hind:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6EFE3; --paper-2:#FBF6EC; --paper-3:#FCFAF4; --paper-sink:#EFE5D4; --paper-edge:#E7DAC4;
+    --ink:#1C1A17; --ink-2:#423C33; --ink-3:#6B6256; --ink-4:#968A78;
+    --terracotta:#A94E1F; --terracotta-bright:#C5612A; --terracotta-700:#88401C;
+    --jade:#1F5B4A; --jade-700:#133A30;
+    --marigold:#E8A33D; --marigold-700:#7A4E12;
+    --line:rgba(28,26,23,.12); --line-2:rgba(28,26,23,.22);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .page{max-width:880px;margin:0 auto;padding:48px 56px;}
+  h1,h2,h3,.display{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.02em;line-height:1.05;}
+  .eyebrow{font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--terracotta);font-weight:500;}
+  header{display:flex;align-items:center;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:22px;margin-bottom:8px;}
+  header img{height:54px;width:auto;}
+  header .t h1{font-size:30px;font-weight:800;}
+  header .t p{color:var(--ink-3);font-size:14px;margin-top:2px;}
+  section{margin-top:34px;}
+  h2{font-size:20px;font-weight:700;color:var(--ink);margin-bottom:14px;padding-bottom:8px;border-bottom:1px solid var(--line);}
+  h3{font-size:14px;font-weight:600;margin:16px 0 8px;color:var(--ink-2);}
+  p{font-size:14px;color:var(--ink-2);} .muted{color:var(--ink-3);font-size:13px;}
+  .brief{background:var(--paper-2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;}
+  .brief .display{font-size:26px;font-weight:800;}
+  .brief .display .accent{color:var(--terracotta-bright);}
+  .three{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;}
+  .chip{background:var(--paper-3);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;}
+  .swatches{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;}
+  .sw{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper-3);}
+  .sw .chipc{height:64px;} .sw .meta{padding:8px 10px;}
+  .sw .name{font-size:12px;font-weight:600;} .sw .hex{font-family:'Spline Sans Mono',monospace;font-size:11px;color:var(--ink-3);}
+  .row-label{font-family:'Spline Sans Mono',monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);margin:18px 0 8px;}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px;}
+  th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);}
+  th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-weight:600;}
+  td.mono{font-family:'Spline Sans Mono',monospace;font-size:12px;}
+  .pass{color:var(--jade);font-weight:700;} .fail{color:var(--terracotta-700);font-weight:700;}
+  .fonts .f{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--paper-2);margin-bottom:10px;}
+  .fonts .f .nm{font-size:13px;font-weight:700;} .fonts .f .specimen{font-size:24px;margin:6px 0;}
+  .dos{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+  .card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--paper-3);}
+  .card.good{border-color:rgba(31,91,74,.4);} .card.bad{border-color:rgba(169,78,31,.4);}
+  .card h4{font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:8px;}
+  .card.good h4{color:var(--jade);} .card.bad h4{color:var(--terracotta-700);}
+  .card ul{list-style:none;font-size:13px;color:var(--ink-2);} .card li{padding:3px 0 3px 18px;position:relative;}
+  .card.good li::before{content:"✓";position:absolute;left:0;color:var(--jade);font-weight:700;}
+  .card.bad li::before{content:"✕";position:absolute;left:0;color:var(--terracotta-700);font-weight:700;}
+  .tone .ex{font-size:14px;margin:4px 0;} .tone .on{color:var(--jade-700);} .tone .off{color:var(--ink-3);text-decoration:line-through;}
+  .deva{font-family:'Hind','Hanken Grotesk',sans-serif;font-size:20px;color:var(--ink);}
+  footer{margin-top:40px;padding-top:18px;border-top:2px solid var(--ink);display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--ink-3);}
+  footer .lg{font-family:'Bricolage Grotesque';font-weight:800;color:var(--ink);font-size:14px;}
+  .pagebreak{page-break-before:always;}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <img src="logos/entyti_transparent_logo_with_name.png" alt="Entyti">
+    <div class="t">
+      <h1>Brand Guidelines</h1>
+      <p>Entyti India · Voice-first automation · v1.0 · June 2026</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="brief">
+      <span class="eyebrow">The brand in one line</span>
+      <div class="display" style="margin-top:6px;">Calls answered. <span class="accent">Leads followed.</span></div>
+      <p style="margin-top:10px;">Entyti India is a voice-first automation agency for Indian SMBs — clinics, real estate, recruitment, services and D2C. We pick up every call in Hindi, Hinglish or English, qualify leads and book appointments, day and night. We are the team behind the phone, not a DIY tool.</p>
+      <div class="three">
+        <span class="chip">Trustworthy</span>
+        <span class="chip">Sharp &amp; capable</span>
+        <span class="chip">Human &amp; warm</span>
+      </div>
+      <p class="muted" style="margin-top:10px;">Premium-but-approachable · human-forward (we hide the tech) · confident-modern · distinctly Indian · never enterprise-cold. Lead with the outcome — never shout "AI".</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>1 · Logo</h2>
+    <p>The logo is the locked anchor of the brand. It is the one element shared with global Entyti. <strong>Never recolour, stretch, rotate, add effects to, or crowd it.</strong> Keep clearspace equal to the height of the circular “E” mark on all sides. Minimum width: 96px on screen, 24mm in print.</p>
+    <div class="dos" style="margin-top:14px;">
+      <div class="card good">
+        <h4>Do</h4>
+        <ul>
+          <li>Use the supplied PNGs as-is</li>
+          <li>Dark logo on light/cream surfaces</li>
+          <li>White logo on dark or photo surfaces</li>
+          <li>Give it room — respect clearspace</li>
+        </ul>
+      </div>
+      <div class="card bad">
+        <h4>Don't</h4>
+        <ul>
+          <li>Recolour or apply gradients</li>
+          <li>Stretch, squash or rotate</li>
+          <li>Add drop shadows or outlines</li>
+          <li>Place on busy/low-contrast backgrounds</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:10px;">Files supplied: full lockup (logo + name), logomark only, wordmark only, “E” monogram, white versions, and favicons — transparent + white-background variants of each.</p>
+  </section>
+
+  <section>
+    <h2>2 · Colour</h2>
+    <p>A warm, distinctly Indian palette — never stark white, never SaaS purple. Cream paper ground, warm near-black ink (the logo anchor), terracotta primary, deep jade for trust/“answered”, marigold (haldi) as a festive highlight.</p>
+
+    <div class="row-label">Surfaces — warm paper</div>
+    <div class="swatches">
+      <div class="sw"><div class="chipc" style="background:#F6EFE3"></div><div class="meta"><div class="name">Page</div><div class="hex">#F6EFE3</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#FBF6EC"></div><div class="meta"><div class="name">Card</div><div class="hex">#FBF6EC</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#FCFAF4"></div><div class="meta"><div class="name">Raised</div><div class="hex">#FCFAF4</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#EFE5D4"></div><div class="meta"><div class="name">Sink</div><div class="hex">#EFE5D4</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#E7DAC4"></div><div class="meta"><div class="name">Edge</div><div class="hex">#E7DAC4</div></div></div>
+    </div>
+
+    <div class="row-label">Ink — warm near-black</div>
+    <div class="swatches">
+      <div class="sw"><div class="chipc" style="background:#1C1A17"></div><div class="meta"><div class="name">Ink (anchor)</div><div class="hex">#1C1A17</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#423C33"></div><div class="meta"><div class="name">Ink-2</div><div class="hex">#423C33</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#6B6256"></div><div class="meta"><div class="name">Ink-3 (muted)</div><div class="hex">#6B6256</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#968A78"></div><div class="meta"><div class="name">Ink-4 *deco</div><div class="hex">#968A78</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#FFFFFF"></div><div class="meta"><div class="name">On-dark</div><div class="hex">#FFFFFF</div></div></div>
+    </div>
+
+    <div class="row-label">Brand accents</div>
+    <div class="swatches">
+      <div class="sw"><div class="chipc" style="background:#A94E1F"></div><div class="meta"><div class="name">Terracotta (primary)</div><div class="hex">#A94E1F</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#C5612A"></div><div class="meta"><div class="name">Terracotta bright</div><div class="hex">#C5612A</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#1F5B4A"></div><div class="meta"><div class="name">Jade (trust)</div><div class="hex">#1F5B4A</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#E8A33D"></div><div class="meta"><div class="name">Marigold</div><div class="hex">#E8A33D</div></div></div>
+      <div class="sw"><div class="chipc" style="background:#7A4E12"></div><div class="meta"><div class="name">Marigold text</div><div class="hex">#7A4E12</div></div></div>
+    </div>
+    <p class="muted" style="margin-top:12px;"><strong>Usage:</strong> Terracotta&nbsp;#A94E1F is the primary action colour (buttons, links) — it carries white text safely. Use the brighter #C5612A only for large display text or decorative fills. Jade = positive / “answered” states. Marigold = warm highlights and voice-pulse; on marigold always use ink/dark text (#7A4E12), never white. Ink-4 is decorative only — never body text.</p>
+  </section>
+
+  <section>
+    <h2>3 · Accessibility (WCAG 2.1)</h2>
+    <p class="muted">Every customer-facing text pairing is measured. Target: normal text ≥ 4.5:1 (AA), large/UI ≥ 3:1.</p>
+    <table>
+      <tr><th>Pairing</th><th>Ratio</th><th>Verdict</th></tr>
+      <tr><td>Ink on Page</td><td class="mono">15.2:1</td><td class="pass">AAA</td></tr>
+      <tr><td>Ink-2 on Page</td><td class="mono">9.5:1</td><td class="pass">AAA</td></tr>
+      <tr><td>Ink-3 (muted) on Page</td><td class="mono">5.2:1</td><td class="pass">AA</td></tr>
+      <tr><td>White on Terracotta&nbsp;#A94E1F (primary)</td><td class="mono">5.0:1</td><td class="pass">AA</td></tr>
+      <tr><td>White on Jade&nbsp;#1F5B4A</td><td class="mono">7.2:1</td><td class="pass">AAA</td></tr>
+      <tr><td>Ink on Marigold&nbsp;#E8A33D</td><td class="mono">8.1:1</td><td class="pass">AAA</td></tr>
+      <tr><td>White on Marigold</td><td class="mono">2.0:1</td><td class="fail">FAIL → use ink</td></tr>
+      <tr><td>Ink-4 on Page</td><td class="mono">3.0:1</td><td class="fail">Decorative only</td></tr>
+    </table>
+  </section>
+
+  <section class="pagebreak">
+    <h2>4 · Typography</h2>
+    <p class="muted">All fonts are free on Google Fonts. In Canva, set these as your Brand Kit fonts.</p>
+    <div class="fonts" style="margin-top:12px;">
+      <div class="f">
+        <div class="specimen display" style="font-weight:800;">Calls answered. Leads followed.</div>
+        <div class="nm">Bricolage Grotesque — Display / headlines</div>
+        <div class="muted">Weights 600–800. Tight tracking. For hero lines and big numbers.</div>
+      </div>
+      <div class="f">
+        <div class="specimen" style="font-family:'Hanken Grotesk';">We pick up every call in Hindi, Hinglish or English.</div>
+        <div class="nm">Hanken Grotesk — Body / UI</div>
+        <div class="muted">Weights 400–700. All paragraphs, labels, buttons.</div>
+      </div>
+      <div class="f">
+        <div class="specimen deva">हर कॉल उठाते हैं — कोई lead miss नहीं होती।</div>
+        <div class="nm">Hind — Devanagari / Hinglish</div>
+        <div class="muted">For Hindi and mixed-script copy. Pairs cleanly with Hanken.</div>
+      </div>
+      <div class="f">
+        <div class="specimen" style="font-family:'Spline Sans Mono';font-size:18px;">24×7 · &lt;2s pickup · 1,284 calls</div>
+        <div class="nm">Spline Sans Mono — Metrics / eyebrows</div>
+        <div class="muted">Numbers, stats, small uppercase labels.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>5 · Voice &amp; tone</h2>
+    <p>Warm, plain-spoken, outcome-led. Talk like a capable teammate, not a tech vendor. Hinglish is welcome where natural. Always lead with the result — calls answered, leads followed, appointments booked.</p>
+    <div class="tone" style="margin-top:12px;">
+      <h3>Examples</h3>
+      <p class="ex on">✓ “Your voice team picks up every call, day and night — so you never lose a lead to a missed ring.”</p>
+      <p class="ex on">✓ “Aaj 4 baje ka slot khaali hai — book kar doon?”</p>
+      <p class="ex off">✗ “Our AI-powered conversational voice agent leverages NLP to handle inbound telephony.”</p>
+      <p class="ex off">✗ “Cutting-edge artificial intelligence for your business.”</p>
+    </div>
+    <p class="muted" style="margin-top:10px;"><strong>Golden rule:</strong> never shout “AI”. SMB owners buy outcomes, not technology.</p>
+  </section>
+
+  <footer>
+    <span class="lg">ENTYTI</span>
+    <span>We grow together · entyti.in · info@entyti.com</span>
+  </footer>
+
+</div>
+</body>
+</html>
